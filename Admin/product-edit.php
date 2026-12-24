@@ -1,4 +1,4 @@
-```php
+
 <?php
 require_once("../model/connect.php");
 error_reporting(2);
@@ -118,7 +118,6 @@ if (isset($_GET['idProduct'])) {
             font-size: 14px;
         }
 
-        /* MAIN CONTENT */
         .main-content {
             margin-left: 250px;
             padding: 100px 30px 30px;
@@ -136,7 +135,6 @@ if (isset($_GET['idProduct'])) {
             margin-bottom: 25px;
         }
 
-        /* FORM CARD */
         .form-card {
             background: white;
             border: none;
@@ -188,7 +186,6 @@ if (isset($_GET['idProduct'])) {
             resize: vertical;
         }
 
-        /* CURRENT IMAGE */
         .current-image {
             display: block;
             width: 130px;
@@ -198,8 +195,6 @@ if (isset($_GET['idProduct'])) {
             border: 1px solid #e5eaf1;
             margin-top: 15px;
         }
-
-        /* STATUS */
         .status-box {
             display: flex;
             gap: 15px;
@@ -223,8 +218,6 @@ if (isset($_GET['idProduct'])) {
         .status-option input {
             margin-right: 7px;
         }
-
-        /* BUTTON */
         .btn-submit {
             background: #3478e5;
             color: white;
@@ -267,36 +260,20 @@ if (isset($_GET['idProduct'])) {
             padding: 20px 30px;
             background: white;
             border-top: 1px solid #edf0f5;
-        }
-
-        @media (max-width: 768px) {
-            .sidebar {
-                display: none;
-            }
-
-            .main-content {
-                margin-left: 0;
-                padding: 90px 15px 20px;
-            }
-
-            .form-card-body {
-                padding: 20px;
-            }
-        }
-    </style>
+        }      
+        </style>
 
 </head>
 
 <body>
 
-    <!-- HEADER -->
+  
     <header class="top-header">
         <div class="logo">
             MyLi<span>Shop</span>
         </div>
     </header>
 
-    <!-- SIDEBAR -->
     <div class="sidebar">
 
         <div class="sidebar-title">Menu chính</div>
@@ -323,7 +300,6 @@ if (isset($_GET['idProduct'])) {
 
     </div>
 
-    <!-- MAIN CONTENT -->
     <main class="main-content">
 
         <h1 class="page-title">Chỉnh sửa sản phẩm</h1>
@@ -333,8 +309,6 @@ if (isset($_GET['idProduct'])) {
         </p>
 
         <?php if ($product) { ?>
-
-            <!-- FORM CARD -->
             <div class="form-card">
 
                 <div class="form-card-header">
@@ -347,7 +321,6 @@ if (isset($_GET['idProduct'])) {
                         method="POST"
                         enctype="multipart/form-data">
 
-                        <!-- TÊN SẢN PHẨM -->
                         <div class="form-group">
 
                             <label class="form-label">Tên sản phẩm</label>
@@ -361,7 +334,6 @@ if (isset($_GET['idProduct'])) {
 
                         </div>
 
-                        <!-- DANH MỤC -->
                         <div class="form-group">
 
                             <label class="form-label">Danh mục sản phẩm</label>
@@ -399,7 +371,6 @@ if (isset($_GET['idProduct'])) {
 
                         </div>
 
-                        <!-- HÌNH ẢNH -->
                         <div class="form-group">
 
                             <label class="form-label">Hình ảnh sản phẩm</label>
@@ -435,7 +406,6 @@ if (isset($_GET['idProduct'])) {
 
                         </div>
 
-                        <!-- MÔ TẢ -->
                         <div class="form-group">
 
                             <label class="form-label">Mô tả sản phẩm</label>
@@ -447,7 +417,6 @@ if (isset($_GET['idProduct'])) {
 
                         </div>
 
-                        <!-- GIÁ VÀ GIẢM GIÁ -->
                         <div class="row">
 
                             <div class="col-md-6">
